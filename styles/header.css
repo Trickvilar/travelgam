@@ -19,6 +19,12 @@ header .container{
   max-width: 394px;
 }
 
+#profile img{
+  object-fit: cover;
+  border-radius: 50%;
+  width: 176px;
+}
+
 #profile h1{
   font: var(--text-lg);
   color: var(--text-color-primary);
