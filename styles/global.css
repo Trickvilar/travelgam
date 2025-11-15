@@ -10,7 +10,38 @@
    --surface-color: #F5F5F5;
    --skeleton-color: #D9D9D9;
    --shape-transparency: #ffffff8f;
+
    --text-color-primary: #313131;
    --text-color-secondary: #6C6C6C;
-   --font-principal: font-family: "Poppins", sans-serif;
+   --font-family: "Poppins", sans-serif;
+   --text-lg: 32px/125% bold;
+   --text-md: 14px 170%;
+   --text-sm: 12px 170%;
+}
+
+body{
+   font-family: var(--font-family);
+   font-size: var(--text-md);
+   color: var(--text-color-secondary);
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+a:hover{
+  text-decoration: underline;
+  color: var(--brand-color);
+}
+
+.container{
+  padding-inline: 32px;
+  margin-inline: auto;
+  max-width: 1280px;
+}
+
+.bg-surface-color{
+  background-color: var(--surface-color);
 }
